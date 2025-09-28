@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <DefineSilverlight>true</DefineSilverlight>
+	<RootNamespace>Xceed.Wpf.Toolkit</RootNamespace>
+	<AssemblyOriginatorKeyFile>sn.snk</AssemblyOriginatorKeyFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OpenSilver" Version="3.2.2" />
+	  <Reference Include="System.ComponentModel.DataAnnotations" />
+	  <Using Include="System" />
+	  <Using Include="System.Collections.Generic" />
+	  <Using Include="System.ComponentModel" />
+	  <Using Include="System.Linq" />
+	  <Using Include="System.Threading" />
+	  <Using Include="System.Threading.Tasks" />
+	  <Using Include="System.Windows" />
+	  <Using Include="System.Windows.Controls" />
+	  <Using Include="System.Windows.Controls.Primitives" />
+	  <Using Include="System.Windows.Input" />
+	  <Using Include="System.Windows.Media" />
+	  <Using Include="System.Windows.Media.Imaging" />
+	  <Using Include="System.Windows.Markup" />
+	  <Using Include="System.Windows.Markup.Primitives" />
+	  <Using Include="System.Windows.Resources" />
+	  <Using Include="System.Windows.Data" />
+	  <Using Include="System.Windows.Threading" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Include="**\*.cs" />
+  </ItemGroup>
+
+</Project>
